@@ -1,14 +1,14 @@
 @font-face {
-  font-family: 'Inter';
-  src: url('./assets/InterVariable.woff2') format('woff2');
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
+  font-family: 'Inter';/*название шрифта*/
+  src: url('./assets/InterVariable.woff2') format('woff2');/*путь к нашему локальному файлу шрифта*/
+  font-style: normal;/*обычное, не курсивное начертание*/
+  font-weight: 100 900;/*диапазон толщины*/
+  font-display: swap;/*пока наш шрифт загружается, браузер показывает запасной*/
 }
 
 :root {
   /* Accent corresponds to Primary in the Figma paint styles. */
-  --color-accent-100: #73A5FF;
+  --color-accent-100: #73A5FF;/*дизайн токены/CSS-перемеменные */
   --color-accent-300: #4C8DFF;
   --color-accent-500: #397DF6;
   --color-accent-700: #2F68CC;
@@ -44,7 +44,7 @@
   --color-light-700: #D5DAE0;
   --color-light-900: #8D9094;
 
-  --color-text-primary: var(--color-dark-900);
+  --color-text-primary: var(--color-dark-900);/*семантический дизайн-токен,var — это способ обратиться к ранее определённой CSS-переменной*/
   --color-text-secondary: var(--color-dark-100);
   --color-text-disabled: var(--color-light-900);
   --color-bg-page: var(--color-light-100);

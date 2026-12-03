@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { ButtonShowcase } from './components/Button/ButtonShowcase'
 import './App.css'
 
 const shades = [100, 300, 500, 700, 900] as const
@@ -69,10 +70,13 @@ function App() {
           </p>
         </div>
         <nav className="ui-kit-navigation" aria-label="Разделы UI Kit">
+          <a href="#buttons">Кнопки</a>
           <a href="#palette">Палитра</a>
           <a href="#typography">Типографика</a>
         </nav>
       </header>
+
+      <ButtonShowcase />
 
       <section className="demo-section" aria-labelledby="palette">
         <header className="demo-section-header">

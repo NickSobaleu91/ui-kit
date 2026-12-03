@@ -1,0 +1,86 @@
+/*оформление демонстрационной страницы, где разложены примеры.*/
+
+.description {
+  margin: 0 0 24px;
+  font: var(--font-text-14);
+  color: var(--color-text-secondary);
+}
+
+.scrollArea {
+  overflow-x: auto;
+  padding: 4px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-dark-700);
+  color: var(--color-light-100);
+  color-scheme: dark;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.caption {
+  padding: 16px;
+  font: var(--font-small);
+  text-align: left;
+  color: var(--color-light-900);
+}
+
+.table th,
+.table td {
+  padding: 20px 8px;
+  border-bottom: 1px solid var(--color-dark-300);
+}
+
+.table th {
+  font: var(--font-text-14-medium);
+  white-space: nowrap;
+}
+
+.table thead th {
+  text-transform: capitalize;
+}
+
+.table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.sampleButton {
+  width: 182px;
+}
+
+.interactive {
+  display: grid;
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  font: var(--font-text-14);
+  cursor: pointer;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.status {
+  margin: 0;
+  font: var(--font-small);
+  color: var(--color-text-secondary);
+}
+
+.fullWidthExample {
+  width: 100%;
+  max-width: 360px;
+}
