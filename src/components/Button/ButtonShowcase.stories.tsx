@@ -17,7 +17,7 @@ export const ClickAndDisable = meta.story({
     await expect(canvas.getByRole('status')).toHaveTextContent('Нажатий: 1')
     await userEvent.click(canvas.getByRole('checkbox', { name: 'Отключить кнопки' }))
     for (const name of ['Primary', 'Secondary', 'Outline', 'Text Button', 'English', 'Кнопка на всю ширину']) {
-      await expect(canvas.getByRole('button', { name, exact: true })).toBeDisabled()
+      await expect(canvas.getByRole('button', { name })).toBeDisabled()
     }
     await userEvent.click(canvas.getByRole('checkbox', { name: 'Отключить кнопки' }))
     await userEvent.click(button)

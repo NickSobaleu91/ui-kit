@@ -37,6 +37,10 @@ Prefer function components and typed native HTML props where appropriate. Use Ra
 
 Stories use CSF factories: import the shared preview, call `preview.meta(...)`, and export `meta.story(...)`. Keep stories alongside their components and follow the installed `/write-stories` skill. ESLint enforces TypeScript, React Hooks, React Refresh, and Storybook rules. No formatter is configured. Avoid unused variables and parameters, which TypeScript checks reject.
 
+## Component Documentation Language
+
+Document every new or updated UI Kit component in Russian, including buttons, checkboxes, inputs, and all other controls. Add a Russian component description in Storybook and Russian descriptions for every component-specific public prop in `argTypes`; include its purpose, supported values, actual default, and relevant behavior or accessibility requirements. Document the main inherited HTML/React props explicitly and explain which remaining native attributes and event handlers are forwarded. Add Russian JSDoc to the component and its own public props for editor hints. Keep prop names, types, and code identifiers unchanged. When the task only requests documentation, preserve rendering, styles, runtime logic, defaults, and existing story interactions. Keep documentation consistent with the implementation and update it when the public API changes.
+
 ## Testing Guidelines
 
 Storybook stories (`*.stories.tsx`) are the current automated test entry points. Vitest's `storybook` project runs them in headless Playwright Chromium; `play` functions verify interactions using `storybook/test`. There is no separate unit test suite, generic `test` script, or coverage threshold.
