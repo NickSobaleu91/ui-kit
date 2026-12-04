@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ButtonShowcase } from './components/Button/ButtonShowcase'
+import { InputShowcase } from './components/Input/InputShowcase'
 import './App.css'
 
 const shades = [100, 300, 500, 700, 900] as const
@@ -71,12 +72,14 @@ function App() {
         </div>
         <nav className="ui-kit-navigation" aria-label="Разделы UI Kit">
           <a href="#buttons">Кнопки</a>
+          <a href="#inputs">Поля ввода</a>
           <a href="#palette">Палитра</a>
           <a href="#typography">Типографика</a>
         </nav>
       </header>
 
       <ButtonShowcase />
+      <InputShowcase />
 
       <section className="demo-section" aria-labelledby="palette">
         <header className="demo-section-header">

@@ -5,6 +5,12 @@ import { Button } from './Button'
 const meta = preview.meta({
   component: Button,                 //указываем, какой React-компонент хотим демонстрировать в Storybook
   tags: ['ai-generated'],            //метка, обозначающая, что истории сгенерированы искусственным интеллектом
+  // Общий контейнер делает переключение fullWidth заметным во всех историях.
+  decorators: [(Story) => (
+    <div style={{ width: 'min(360px, 80vw)', textAlign: 'center' }}>
+      <Story />
+    </div>
+  )],
   parameters: {
     layout: 'centered',
     docs: {
@@ -39,7 +45,8 @@ const meta = preview.meta({
       table: { category: 'Оформление', defaultValue: { summary: 'false' } },
     },
     fullWidth: {
-      description: 'Занимает всю ширину родительского контейнера.',
+      description: 'Занимает всю ширину родительского контейнера. В историях ширина контейнера ограничена 360 px.',
+      control: 'boolean',
       table: { category: 'Оформление', defaultValue: { summary: 'false' } },
     },
     startIcon: {
@@ -149,7 +156,6 @@ export const Compact = meta.story({ args: { compact: true } })
 
 export const FullWidth = meta.story({
   args: { fullWidth: true },
-  decorators: [(Story) => <div style={{ width: 'min(360px, 80vw)' }}><Story /></div>],
 })
 
 export const WithIcon = meta.story({

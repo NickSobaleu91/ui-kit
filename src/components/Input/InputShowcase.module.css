@@ -1,0 +1,102 @@
+.description {
+  margin: 0 0 24px;
+  font: var(--font-text-14);
+  color: var(--color-text-secondary);
+}
+
+.figmaSurface {
+  --color-text-primary: var(--color-light-100);
+  --color-text-secondary: var(--color-light-900);
+  --color-text-disabled: var(--color-dark-100);
+  --color-bg-surface: var(--color-dark-500);
+
+  overflow-x: auto;
+  padding: 4px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-dark-700);
+  color: var(--color-light-100);
+  color-scheme: dark;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table caption {
+  padding: 16px;
+  font: var(--font-small);
+  text-align: left;
+  color: var(--color-light-900);
+}
+
+.table th,
+.table td {
+  padding: 20px 16px;
+  border-bottom: 1px solid var(--color-dark-300);
+  vertical-align: top;
+}
+
+.table th {
+  font: var(--font-text-14-medium);
+  white-space: nowrap;
+}
+
+.table thead th {
+  text-transform: capitalize;
+}
+
+.table td > div {
+  min-width: 315px;
+}
+
+.table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.interactive,
+.form {
+  display: grid;
+  justify-items: start;
+  gap: 20px;
+}
+
+.interactive {
+  margin-top: 32px;
+}
+
+.form,
+.grid {
+  width: 100%;
+  min-width: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: var(--font-text-14);
+  cursor: pointer;
+}
+
+.status {
+  margin: 0;
+  font: var(--font-text-14);
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

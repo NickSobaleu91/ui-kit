@@ -12,4 +12,6 @@ Run commands from the repository root:
 
 Stories use colocated `*.stories.tsx` files and the CSF factories from `.storybook/preview.tsx`: `preview.meta(...)` and `meta.story(...)`. Button stories cover variants, disabled state, icons, compact spacing, full width, click callbacks, and a concrete CSS check. ButtonShowcase stories cover the Figma state matrix and the click counter with the disable toggle.
 
+Input stories cover ordinary fields, leading/trailing icons, search, password visibility, error and helper descriptions, hover, keyboard focus, disabled/read-only fields, controlled values, and full width. InputShowcase displays all 18 Figma combinations and a local form with native validation. The eye and search SVG assets were exported from Figma. No additional dependencies are required.
+
 The initializer also installs Storybook agent skills and records their versions in `skills-lock.json`. Keep those files with the configuration. Generated builds, browser binaries, and dependencies are not committed.
