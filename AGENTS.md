@@ -4,9 +4,9 @@
 
 This repository is a React 19 and TypeScript UI Kit built with Vite, Radix UI Primitives, CSS Modules, and Storybook 11.
 
-- `src/main.tsx` mounts the application; `src/App.tsx` displays the UI Kit's buttons, inputs, palette, and typography.
+- `src/main.tsx` mounts the application; `src/App.tsx` displays the UI Kit's buttons, inputs, checkboxes, palette, and typography.
 - `src/index.css` defines the shared color palette, typography, global styles, and system-driven light/dark theme; `src/App.css` styles the showcase layout.
-- `src/components/` holds reusable components. `Button/` and `Input/` contain their implementations, public exports in `index.ts`, CSS Modules, showcases, and colocated `*.stories.tsx` files. Input covers text-like inputs, search, and password visibility with native HTML props and accessible labels/messages.
+- `src/components/` holds reusable components. `Button/`, `Input/`, and `Checkbox/` contain their implementations, public exports in `index.ts`, CSS Modules, showcases, and colocated `*.stories.tsx` files. Input covers text-like inputs, search, and password visibility. Checkbox uses Radix Checkbox for controlled/uncontrolled and indeterminate selection, keyboard support, and forms. Both support accessible labels/messages.
 - `src/assets/` holds imported images and SVGs. `public/` holds static files referenced directly, such as `/icons.svg`.
 - `.storybook/main.ts` configures React + Vite and addons; `.storybook/preview.tsx` loads shared CSS, Autodocs, and background options. `.storybook/README.md` documents the setup.
 - `vite.config.ts` configures the application and Vitest's `storybook` browser test project. `vitest.shims.d.ts` supplies Playwright browser types.

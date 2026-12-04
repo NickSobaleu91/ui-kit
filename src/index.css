@@ -62,6 +62,13 @@
   --color-warning: var(--color-warning-900);
   --color-success: var(--color-success-900);
 
+  --color-checkbox-fill: var(--color-dark-900);
+  --color-checkbox-mark: var(--color-light-100);
+  --color-checkbox-border: var(--color-dark-100);
+  --color-checkbox-active: var(--color-light-700);
+  --color-checkbox-disabled-fill: var(--color-light-700);
+  --color-checkbox-disabled-mark: var(--color-light-900);
+
   --font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-size-xs: 12px;
   --font-size-sm: 14px;
@@ -127,6 +134,12 @@
     --color-danger: var(--color-danger-100);
     --color-warning: var(--color-warning-100);
     --color-success: var(--color-success-100);
+    --color-checkbox-fill: var(--color-light-100);
+    --color-checkbox-mark: var(--color-dark-900);
+    --color-checkbox-border: var(--color-light-500);
+    --color-checkbox-active: var(--color-dark-100);
+    --color-checkbox-disabled-fill: var(--color-dark-100);
+    --color-checkbox-disabled-mark: var(--color-light-700);
   }
 }
 
